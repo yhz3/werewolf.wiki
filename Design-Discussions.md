@@ -9,3 +9,5 @@ We originally thought of having a different View and ViewModel for the stories (
 ## Nov 27 
 
 We talked about how we wanted to implement a Player Factory so that it would make role assignment more scalable as we create more Player roles, but since our MVP only has two roles, we have left it out for now, and will consider it for the future.
+
+We also discussed implementing the logic of CheckWin in the VotePlayer use case since technically wins are decided during VotePlayer (i.e. if there are 2 players and 1 werewolf left and a player is voted out, the werewolf is guaranteed to win as he can kill the remaining player at night), but at that point the application and business logic were already tied to doing it in the way such that games end when either all werewolves are dead or all villagers are dead.
