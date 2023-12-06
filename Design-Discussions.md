@@ -6,7 +6,7 @@ We were originally going to use text files to store the game info and conversati
 
 We originally thought of having a different View and ViewModel for the stories (i.e. when the werewolves killed a villager or when a player was voted out), but we decided upon just having a popup display the story instead, as it would be simpler to implement while maintaining the same functionality, as we wouldn't need to create an entire new Continue use case just to switch from a story back into the game.
 
-## Nov 27 
+### Nov 27 
 
 We talked about how we wanted to implement a Player Factory so that it would make role assignment more scalable as we create more Player roles, but since our MVP only has two roles, we have left it out for now, and will consider it for the future.
 
